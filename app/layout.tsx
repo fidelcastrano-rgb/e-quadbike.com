@@ -23,7 +23,16 @@ export const metadata: Metadata = {
     template: '%s | e-quadbike.co.uk',
   },
   description: 'Discover premium electric quad bikes for adults, kids, and off-road adventures. Shop high-performance battery-powered ATVs with fast UK delivery.',
-  keywords: ['electric quad bikes', 'electric ATV', 'buy quad bike uk', 'electric off-road vehicles', 'kids electric quad'],
+  keywords: [
+    'electric quad bikes',
+    'electric ATV',
+    'buy quad bike uk',
+    'electric off-road vehicles',
+    'kids electric quad',
+    'electric dirt bikes uk',
+    'electric cargo bike uk',
+    'road legal electric quad'
+  ],
   openGraph: {
     type: 'website',
     locale: 'en_GB',
