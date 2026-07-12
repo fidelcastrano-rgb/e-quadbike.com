@@ -15,22 +15,18 @@ function CheckoutForm() {
   const searchParams = useSearchParams();
   const router = useRouter();
   
-  const [productName, setProductName] = useState('Standard Item');
-  const [productPrice, setProductPrice] = useState(0);
+  const [productName, setProductName] = useState(() => {
+    return (searchParams && searchParams.get('title')) || 'Standard Item';
+  });
+  const [productPrice, setProductPrice] = useState(() => {
+    return (searchParams && Number(searchParams.get('price'))) || 0;
+  });
   
   const [shippingMethod, setShippingMethod] = useState(SHIPPING_OPTIONS[1]);
   const [paymentMethod, setPaymentMethod] = useState('credit_card');
   const [isSubmitting, setIsSubmitting] = useState(false);
   const [isSuccess, setIsSuccess] = useState(false);
   const [error, setError] = useState('');
-
-  // Use effects to read product from URL
-  useEffect(() => {
-    const title = searchParams.get('title');
-    const price = searchParams.get('price');
-    if (title) setProductName(title);
-    if (price) setProductPrice(Number(price));
-  }, [searchParams]);
 
   const total = productPrice + shippingMethod.price;
 

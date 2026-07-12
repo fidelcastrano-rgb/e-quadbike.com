@@ -20,7 +20,7 @@ export default function PrivacyPage() {
 
           <h2 className="text-xl font-bold text-white mt-8 mb-4">Collecting Personal Information</h2>
           <p>
-            When you visit the Site, we collect certain information about your device, your interaction with the Site, and information necessary to process your purchases. We may also collect additional information if you contact us for customer support. In this Privacy Policy, we refer to any information that can uniquely identify an individual as "Personal Information".
+            When you visit the Site, we collect certain information about your device, your interaction with the Site, and information necessary to process your purchases. We may also collect additional information if you contact us for customer support. In this Privacy Policy, we refer to any information that can uniquely identify an individual as &quot;Personal Information&quot;.
           </p>
 
           <h2 className="text-xl font-bold text-white mt-8 mb-4">Using Personal Information</h2>

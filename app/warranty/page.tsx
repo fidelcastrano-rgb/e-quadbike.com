@@ -14,12 +14,12 @@ export default function WarrantyPage() {
         
         <div className="prose prose-invert prose-blue max-w-none text-gray-300 leading-relaxed text-sm sm:text-base space-y-6">
           <p>
-            We stand behind the quality and durability of our electric quad bikes and dirt bikes. All our products come with a manufacturer's warranty to give you peace of mind.
+            We stand behind the quality and durability of our electric quad bikes and dirt bikes. All our products come with a manufacturer&apos;s warranty to give you peace of mind.
           </p>
 
           <h2 className="text-xl font-bold text-white mt-8 mb-4">Standard Warranty Coverage</h2>
           <p>
-            Our standard manufacturer's warranty typically covers:
+            Our standard manufacturer&apos;s warranty typically covers:
           </p>
           <ul className="list-disc pl-5 space-y-2">
             <li><strong>Motor and Frame:</strong> Typically covered for 6 to 12 months against manufacturing defects.</li>

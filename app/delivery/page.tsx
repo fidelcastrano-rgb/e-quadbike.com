@@ -35,7 +35,7 @@ export default function DeliveryPage() {
 
           <h2 className="text-xl font-bold text-white mt-8 mb-4">Receiving Your Delivery</h2>
           <p>
-            An adult must be present to sign for the delivery. Please inspect the packaging and the product for any signs of damage before signing the delivery note. If you notice any damage, you must note it on the courier's documentation and contact our support team immediately.
+            An adult must be present to sign for the delivery. Please inspect the packaging and the product for any signs of damage before signing the delivery note. If you notice any damage, you must note it on the courier&apos;s documentation and contact our support team immediately.
           </p>
         </div>
       </div>
