@@ -1,5 +1,6 @@
 import { Metadata } from 'next';
-import { Mail, MapPin, Phone, MessageSquare } from 'lucide-react';
+import { Mail, MapPin, Phone } from 'lucide-react';
+import { ContactForm } from '../../components/contact/ContactForm';
 
 export const metadata: Metadata = {
   title: 'Contact Us | e-quadbike.co.uk',
@@ -59,53 +60,8 @@ export default function ContactPage() {
 
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 max-w-6xl mx-auto items-start">
           {/* Contact Form with Elegant Dark Aesthetics */}
-          <div className="lg:col-span-7 bg-white/5 border border-white/10 p-8 sm:p-10 rounded-2xl backdrop-blur-md">
-            <h2 className="text-2xl font-extrabold text-white mb-6 flex items-center gap-2 tracking-tight">
-              <MessageSquare className="w-5 h-5 text-blue-400" />
-              Send us a message
-            </h2>
-            <form className="space-y-6">
-              <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
-                <div>
-                  <label className="block text-xs font-semibold text-gray-400 uppercase tracking-wider mb-2">First Name</label>
-                  <input 
-                    type="text" 
-                    className="w-full bg-white/5 border border-white/10 rounded-lg px-4 py-3 text-white placeholder-gray-500 focus:border-blue-500 focus:outline-none transition-colors" 
-                    placeholder="John" 
-                  />
-                </div>
-                <div>
-                  <label className="block text-xs font-semibold text-gray-400 uppercase tracking-wider mb-2">Last Name</label>
-                  <input 
-                    type="text" 
-                    className="w-full bg-white/5 border border-white/10 rounded-lg px-4 py-3 text-white placeholder-gray-500 focus:border-blue-500 focus:outline-none transition-colors" 
-                    placeholder="Doe" 
-                  />
-                </div>
-              </div>
-              <div>
-                <label className="block text-xs font-semibold text-gray-400 uppercase tracking-wider mb-2">Email Address</label>
-                <input 
-                  type="email" 
-                  className="w-full bg-white/5 border border-white/10 rounded-lg px-4 py-3 text-white placeholder-gray-500 focus:border-blue-500 focus:outline-none transition-colors" 
-                  placeholder="john@example.com" 
-                />
-              </div>
-              <div>
-                <label className="block text-xs font-semibold text-gray-400 uppercase tracking-wider mb-2">Message</label>
-                <textarea 
-                  rows={5} 
-                  className="w-full bg-white/5 border border-white/10 rounded-lg px-4 py-3 text-white placeholder-gray-500 focus:border-blue-500 focus:outline-none transition-colors" 
-                  placeholder="How can our specialist team help you today?"
-                ></textarea>
-              </div>
-              <button 
-                type="button" 
-                className="w-full bg-blue-600 text-white font-bold text-sm uppercase tracking-widest rounded-lg py-4 hover:bg-blue-500 hover:scale-[1.01] active:scale-95 transition-all duration-200 shadow-lg shadow-blue-600/10 cursor-pointer"
-              >
-                Send Message
-              </button>
-            </form>
+          <div className="lg:col-span-7">
+            <ContactForm />
           </div>
 
           {/* Contact Details with Elegant Dark Elements */}
